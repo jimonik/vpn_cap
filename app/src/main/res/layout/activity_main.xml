@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="状态: 未运行"
+        android:textSize="18sp"
+        android:layout_marginTop="48dp" />
+
+    <Button
+        android:id="@+id/btnToggleVpn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="开始捕获"
+        android:textSize="16sp"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="12dp"
+        android:layout_marginTop="32dp" />
+
+    <Button
+        android:id="@+id/btnTestRequest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="发送测试请求"
+        android:textSize="16sp"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="12dp"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvPackageInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📦 当前应用: 加载中..."
+        android:textSize="14sp"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="说明：\n\n⚠️ 注意：VPN会捕获设备上所有应用的流量，不仅仅是本应用！\n\n1. 点击开始捕获启动VPN服务\n2. 点击发送测试请求测试本app的HTTP流量\n3. 在Logcat中查看捕获的流量\n4. 过滤标签: VPN_CAPTURE\n\n捕获内容：\n✓ HTTP明文请求/响应（完整）\n✓ HTTPS加密连接（仅检测）\n✓ DNS查询（UDP 53端口）\n✓ 所有TCP/UDP连接"
+        android:textSize="14sp"
+        android:lineHeight="24dp"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>

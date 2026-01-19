@@ -151,12 +151,12 @@ class MainActivity : AppCompatActivity() {
     private fun updateUI() {
         if (isVpnRunning) {
             binding.btnToggleVpn.text = "停止捕获"
-            binding.tvStatus?.text = "状态: 正在捕获流量..."
-            binding.tvStatus?.setTextColor(getColor(android.R.color.holo_green_dark))
+            binding.tvStatus.text = "状态: 正在捕获流量..."
+            binding.tvStatus.setTextColor(getColor(android.R.color.holo_green_dark))
         } else {
             binding.btnToggleVpn.text = "开始捕获"
-            binding.tvStatus?.text = "状态: 未运行"
-            binding.tvStatus?.setTextColor(getColor(android.R.color.holo_red_dark))
+            binding.tvStatus.text = "状态: 未运行"
+            binding.tvStatus.setTextColor(getColor(android.R.color.holo_red_dark))
         }
     }
 
